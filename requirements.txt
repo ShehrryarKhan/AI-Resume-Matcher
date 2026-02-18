@@ -4,3 +4,9 @@ scikit-learn
 python-multipart
 pydantic
 PyPDF2
+
+
+
+
+
+
